@@ -1,0 +1,198 @@
+/* custom cursor everywhere */
+body {
+  background-color: #ffe6f2;
+  font-family: "Comfortaa", sans-serif;
+  color: #6b4e57;
+  cursor: url('cursor.png'), auto;
+}
+
+/* force cursor on ALL elements */
+* {
+  cursor: url('cursor.png'), auto !important;
+}
+
+/* clickable elements */
+a, button {
+  cursor: url('cursor.png'), pointer !important;
+}
+
+/* top navigation */
+.custom-navbar {
+  background-color: #fff8e7;
+  border-bottom: 2px solid #f3c6d8;
+}
+
+.navbar-brand {
+  color: #6b4e57;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navbar-brand:hover {
+  color: #d66a9f;
+}
+
+.nav-text {
+  color: #6b4e57;
+  font-size: 0.9rem;
+}
+
+.nav-text a {
+  color: #6b4e57;
+  text-decoration: none;
+}
+
+.nav-text a:hover {
+  color: #d66a9f;
+}
+
+/* intro */
+.intro-box {
+  background-color: #fff8e7;
+  border: 2px solid #f3c6d8;
+  border-radius: 30px;
+  padding: 40px 25px;
+  max-width: 650px;
+  box-shadow: 0 8px 20px rgba(214, 106, 159, 0.15);
+}
+
+.intro-box h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.intro-box p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* flower cards */
+.flower-card {
+  display: block;
+  background-color: #fff8e7;
+  border: 2px solid #f3c6d8;
+  border-radius: 28px;
+  padding: 35px 15px;
+  text-decoration: none;
+  color: #6b4e57;
+  box-shadow: 0 6px 16px rgba(214, 106, 159, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.flower-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 22px rgba(214, 106, 159, 0.22);
+  color: #d66a9f;
+}
+
+.flower-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.flower-card h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+footer {
+  color: #8a6f78;
+  font-size: 0.85rem;
+}
+
+/* mobile adjustments */
+@media (max-width: 576px) {
+  .intro-box h1 {
+    font-size: 2.2rem;
+  }
+
+  .nav-text {
+    font-size: 0.8rem;
+  }
+
+  .flower-icon {
+    font-size: 2.5rem;
+  }
+}
+
+/* happy page */
+.happy-page {
+  background-color: #ffe6f2;
+  overflow-x: hidden;
+}
+
+#happy-sketch {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.happy-content {
+  position: relative;
+  z-index: 2;
+}
+
+.happy-card {
+  background-color: #fff8e7;
+  border: 2px solid #f3c6d8;
+  border-radius: 35px;
+  padding: 40px 25px;
+  max-width: 600px;
+  box-shadow: 0 8px 24px rgba(214, 106, 159, 0.18);
+}
+
+.happy-card h1 {
+  color: #d99a2b;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.happy-flower {
+  width: 180px;
+  max-width: 80%;
+  margin-bottom: 25px;
+}
+
+.happy-message {
+  font-size: 1.1rem;
+  color: #6b4e57;
+  margin-bottom: 25px;
+}
+
+.sunshine-button {
+  background-color: #fff1a8;
+  border: 2px solid #f3c6d8;
+  border-radius: 25px;
+  padding: 12px 22px;
+  color: #6b4e57;
+  font-family: "Comfortaa", sans-serif;
+  transition: 0.25s ease;
+}
+
+.sunshine-button:hover {
+  background-color: #ffd6e8;
+  transform: translateY(-3px);
+}
+
+.hidden-message {
+  display: none;
+  margin-top: 20px;
+  color: #d99a2b;
+  font-weight: 600;
+}
+
+.return-button {
+  display: inline-block;
+  margin-top: 30px;
+  color: #6b4e57;
+  text-decoration: none;
+}
+
+.return-button:hover {
+  color: #d66a9f;
+}
